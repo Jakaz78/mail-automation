@@ -39,10 +39,10 @@ A Python application that automatically categorizes Outlook emails based on send
 2.  **Configure Categories**:  
     Edit  `config.py`  to define your email categorization rules:
     
-    `scopes =  {   
-    "CategoryName1":  {"email1@domain.com",  "email2@domain.com"}, 
-    "CategoryName2":  {"sender-name",  "another@email.com"}, # Add your categories here 
-    }` 
+    `scopes =`<br>  `{ `<br>
+    &emsp;&emsp;`"CategoryName1":  {"email1@domain.com",  "email2@domain.com"},`<br> 
+    &emsp;&emsp;`"CategoryName2":  {"sender-name",  "another@email.com"},`<br> 
+    `}` 
     
 
 
@@ -50,7 +50,13 @@ A Python application that automatically categorizes Outlook emails based on send
 
 Define your email categories in  `config.py`  by mapping sender information to category names:
 
-`Canada =  {"sender1@company.com",  "sender2@company.com"} Germany =  {"important@client.de",  "John Smith"} # ... add more categories   scopes =  {   "Work-Canada": Canada, "Work-Germany": Germany, # ... map categories to email sets }` 
+`Canada =  {"sender1@company.com",  "sender2@company.com"}`<br> 
+`Germany =  {"important@client.de",  "John Smith"}`<br>
+
+`scopes =`<br>  `{`  
+&emsp;&emsp;`"Work-Canada": Canada,`<br>
+&emsp;&emsp;`"Work-Germany": Germany,`<br>
+`}`
 
 ## Application Settings
 
